@@ -25,13 +25,15 @@ My work focuses on:
 I invented the theoretical architecture for the open-source autonomous trading AI **bitBuyer 0.8.1.a**, beginning from a modest 2013 MacBook Air and continuing now with:
 
 - **MacBook Pro (2023) — M3 Max / 128GB Unified Memory**  
-  (heavy user; my primary laboratory)
+  (heavy user; my primary laboratory)  
 - **ChatGPT Plus**  
-  (heavy user — subscribing, naturally; my constant dialogic partner)
+  (heavy user — subscribing, naturally; my constant dialogic partner)  
 - **Google Chrome**  
-  (heavy user; preferred environment for research and rapid information scanning)
+  (heavy user; preferred environment for research and rapid information scanning)  
 - **Visual Studio Code**  
-  (heavy user; thank you, Microsoft, for a surprisingly elegant editor)
+  (heavy user; thank you, Microsoft, for a surprisingly elegant editor)  
+
+And—on a slightly personal note—my **Meta Verified Badge** was [approved in roughly two minutes](https://bitbuyer.dev/2025/05/01/how-i-got-that-elusive-meta-verification-badge-on-facebook-and-why-it-actually-mattered/) while my Facebook account was still almost entirely blank. I interpreted this as evidence that the **bitBuyer Project** had already been reviewed in advance. A quiet and unexpected vote of confidence. Thank you.
 
 My professional goal is simple yet earnest:  
 **To contribute to the reduction of structural global risks by offering architecture-level solutions rather than rhetoric.**
