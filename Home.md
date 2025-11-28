@@ -1,9 +1,7 @@
-# Welcome
-
-This repository is presented with a deep sense of transparency, and responsibility.  
+Welcome. This repository is presented with a deep sense of transparency, and responsibility.  
 It serves as the conceptual entry point to my long-term research program:
 
-## **Human Civilization Software Update 3.0**  
+# **Human Civilization Software Update 3.0**  
 *A non-violent, institutionally governed, and autonomously self-correcting ethical operating system for humanity—one that does not destroy or reject capitalism, but **respects its historical achievements while democratically resolving the structural problems capitalism alone cannot address, by absorbing it as one functional subsystem within a larger ethical ecosystem**. Through this integration, Ethicalism becomes a higher-order civilizational framework in which the economic self-circulation of bitBuyer 0.8.1.a operates not as an alternative to capitalism, but as an ethical regulator that allows capitalism to function fairly, transparently, and without systemic externalities.*
 
 The paper corresponding to this framework is planned for public release within **1 to 5 years, or later if required**. Its purpose is not to advocate for ideology, but to propose a **technically implementable, ethically governed, and institutionally stable** mechanism for updating human civilization without coercion, centralization, or monopoly.
@@ -169,8 +167,7 @@ I live with Autism Spectrum Disorder, which leads to significant difficulty in s
 
 # Wikipedia Record (Full Accountability)
 
-I previously attempted to improve programming-related articles on Wikipedia but unintentionally made errors due to overreliance on AI.  
-This resulted in community harm. In distress, I mistakenly posted as a third party. My account is now indefinitely blocked.
+I previously attempted to improve programming-related articles on Wikipedia but unintentionally made errors due to overreliance on AI. This resulted in community harm. In distress, I mistakenly posted as a third party. My account is now indefinitely blocked.
 
 I document this fully:
 
