@@ -24,10 +24,14 @@ My work focuses on:
 
 I invented the theoretical architecture for the open-source autonomous trading AI **bitBuyer 0.8.1.a**, beginning from a modest 2013 MacBook Air and continuing now with:
 
-- **MacBook Pro (2023) — M3 Max / 128GB Unified Memory** Heavy User
-- Visual Studio Code Heavy User
-- ChatGPT Plus (subscribing) Heavy User
-- Google Chrome Heavy User (preferred)
+- **MacBook Pro (2023) — M3 Max / 128GB Unified Memory**  
+  (heavy user; my primary laboratory)
+- **ChatGPT Plus**  
+  (heavy user — subscribing, naturally; my constant dialogic partner)
+- **Google Chrome**  
+  (heavy user; preferred environment for research and rapid information scanning)
+- **Visual Studio Code**  
+  (heavy user; thank you, Microsoft, for a surprisingly elegant editor)
 
 My professional goal is simple yet earnest:  
 **To contribute to the reduction of structural global risks by offering architecture-level solutions rather than rhetoric.**
@@ -70,7 +74,8 @@ My work is an effort to speak responsibly about the world we share.
 Between ages 16 and 32, I engaged in continuous cultural and knowledge intake:  
 - approx. **2,000 anime series**  
 - major Western dramas and films  
-- NHK News 7, NHK Special, and economic broadcasting  
+- NHK News 7, NHK Close-up Gendai, NHK Special, and TV Tokyo economic broadcasting  
+- Complete coverage  
 - typically at **2.4×**, **3.4×**, or **4.4×** speed  
 
 This extensive input across narrative, institutional, and scientific domains underpins my analytical style and philosophical architecture. The result is a cognitive practice resembling what I call **Homo Deus–style hybrid intelligence**—a synthesis of human and AI reasoning.
