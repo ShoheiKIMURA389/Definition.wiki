@@ -24,10 +24,10 @@ My work focuses on:
 
 I invented the theoretical architecture for the open-source autonomous trading AI **bitBuyer 0.8.1.a**, beginning from a modest 2013 MacBook Air and continuing now with:
 
-- **MacBook Pro (2023) — M3 Max / 128GB Unified Memory**
-- Visual Studio Code
-- ChatGPT (subscribing)
-- Google Chrome (preferred)
+- **MacBook Pro (2023) — M3 Max / 128GB Unified Memory** Heavy User
+- Visual Studio Code Heavy User
+- ChatGPT Plus (subscribing) Heavy User
+- Google Chrome Heavy User (preferred)
 
 My professional goal is simple yet earnest:  
 **To contribute to the reduction of structural global risks by offering architecture-level solutions rather than rhetoric.**
