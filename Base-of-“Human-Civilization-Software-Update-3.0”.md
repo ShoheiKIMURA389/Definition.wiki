@@ -1763,3 +1763,73 @@ Thus emerges a new knowledge–rights–civilization-update order, built atop th
 ©2025/11/20  
 Yōhaku KIMURA (Shohei KIMURA)  
 All Rights Reserved.  
+
+## Definition 43
+This definition exists in Ethicalism because it formalizes a nonviolent, non-monopolistic, autonomy-preserving, and transparently governed mechanism through which a philosophical corpus can outlive its creator, ensuring that its institutional continuity does not depend on personal survival but instead on a structural transfer that protects the architecture of Ethicalism from dissolution, distortion, or privatization; by entrusting the corpus to a public custodian only at the moment of death, the model prevents monopolistic capture, preserves civic transparency, sustains autonomous circulation of ideas, and aligns with Ethicalism’s mandate that civilization must update itself through systems rather than through individuals, thus allowing the philosophy to persist as a self-renewing civic asset even when the originating life ends.
+
+### Definition: Posthumous Transfer of Ethicalist Copyright to the State
+Ⅰ. Declaration of Thought  
+In the singular and irreversible moment of my death, I must make clear in advance my intention that the entirety of the Ethicalist corpus I have constructed will not remain confined to my personal domain but will instead be entrusted to this nation. Thought, when its bearer disappears, is ordinarily fated to disperse. I refuse that fate. Even the final instant at the terminus of my life shall serve the continuity of civilization.  
+
+Ⅱ. Preservation Beyond the Individual  
+This intention is not born of a desire to subordinate myself to the state, nor to see my thought dominate it. It is the most tranquil conclusion available for ensuring that the breath of the philosophy does not sever when the vessel that carried it dies. It is simply the decision to prepare a path on which the principles may continue to walk autonomously after I am gone.  
+
+Ⅲ. Ethicalist Foundations  
+My thought, under the name Ethicalism, emerged from principles of nonviolent institutional renewal, impossibility of monopoly, autonomous circulation, and the maximization of transparency and freedom. These principles have grown beyond the scale of a single human life. Therefore I will not allow them to collapse into vacancy after my death.  
+
+Ⅳ. Responsibility of the Living  
+At the boundary where the living become the dead, it is the responsibility of the living to determine the fate of their thought. It is not my wish to burden those who remain. Thus I have come to understand that I must speak with the nation while alive and carve this intention of transfer clearly into form.  
+
+Ⅴ. Structural Mechanism of Transfer  
+The mechanism by which copyright transfers to the state upon my death is not an act of whim but a quiet structure designed to formalize succession. To protect a philosophy is not to enclose it but to prepare the conduit through which it may pass into the future.  
+
+Ⅵ. Constraint on the State  
+Once the state receives my intention, it must not bend the philosophy arbitrarily in any direction. To preserve thought is not to dominate but to exercise restraint. Without this restraint as a premise, I would not choose to entrust it.  
+
+Ⅶ. Continuity Without the Individual  
+Even if the philosophy transfers to the state after my death, this does not signify the erasure of the individual. My name recedes into the background so that the philosophy may stand at the front. I do not fear this; I welcome it. A philosophy acquires its true strength only when it surpasses the shadow of its creator.  
+
+Ⅷ. Minimal Framework for Survival  
+This transfer is not for honor or acclaim but constitutes merely the minimal framework needed to prevent decay. For the philosophy to continue after I vanish, it must be entrusted to someone. I judge the state to be the most appropriate custodian.  
+
+Ⅸ. Window Opened Toward the Future  
+Taken as a whole, this automatic transfer of copyright upon my death is a window I have opened in advance toward the future to prevent the cessation of thought. I write this declaration in the hope that the window will remain open and allow light to pass through long after I am gone.
+
+©2025/12/1  
+Yōhaku KIMURA (Shohei KIMURA)  
+All Rights Reserved.  
+
+## Definition 44
+This definition exists in Ethicalism because it formalizes the supranational ethical safeguards required to prevent any state inheriting the Ethicalism corpus from instrumentalizing the ideology for power, ensuring through nonviolent institutional oversight, anti-monopolistic governance, enforced transparency, and polycentric correction mechanisms that the Ethicalism OS remains a civilizational operating system rather than a political asset, preserving long-horizon ideological integrity and guaranteeing that Ethicalism continues to function as a self-correcting, future-oriented ethical architecture for humanity.
+
+### Definition: Ethical Oversight and the Sovereign Transfer of Ideological Stewardship
+Ⅰ. Declaration of Thought  
+The nation that inherits the corpus of Ethicalism must host an oversight mechanism constituted by the Ethics Committee, the top-level organ I design within the United Nations structure, ensuring that all operations remain aligned with the ethical trajectory prescribed in the corpus. To inherit an ideology is simultaneously to assume the obligation to obey it; this truth I define in advance.
+
+Ⅱ. Structural Nonviolence and Plural Governance  
+The Ethicalism OS is sustained by principles of nonviolent institutional renewal, non-monopolizability, maximal transparency and freedom, and a polycentric decision architecture. A nation entrusted with this ideology must not deviate from these principles. Any deviation constitutes not governance but the exploitation of ideology as an instrument of power.
+
+Ⅲ. Protection Against Instrumentalization  
+When a nation begins to treat ideology as a tool for its own advantage, ideology dies. And when ideology dies, civilizational renewal ceases. I do not allow such death. Therefore I place the Ethics Committee above the nation, empowered to intervene whenever the ideological path is abandoned.
+
+Ⅳ. Supranational Ethical Authority  
+The Ethics Committee possesses the authority to intervene in domestic governance. Intervention in domestic affairs is ordinarily to be avoided. Yet any nation that adopts the Ethicalism OS assumes a global obligation to demonstrate ethical discipline. Once a nation bears such duty, oversight and corrective intervention become a natural consequence.
+
+Ⅴ. Intervention as Preservation  
+Intervention is not punishment; it is the preservation of ideology. Its function is to safeguard the civilizational trajectory defined by Ethicalism, transcending national interests and political contingencies. It binds no nation in chains; it anchors humanity to its ethical horizon.
+
+Ⅵ. Collaborative Equilibrium  
+The Ethics Committee does not antagonize nations. Instead it supports them, protects the ideology, and opens pathways to the future. It identifies blind spots a nation may overlook and restores the temperance that political structures often erode.
+
+Ⅶ. Reciprocal Obligation  
+A nation is both the operator of ideology and the subject of oversight. To be monitored is not humiliation. A nation that bears ethics must be governed by ethics. This is the inescapable duty of any state that adopts the Ethicalism OS.
+
+Ⅷ. Safeguard Against Politicization  
+I design this structure so that ideology does not degrade into politics the moment it enters state hands. Ideology surpasses the state, and the state sustains the future by borrowing that ideology. When this hierarchy is misconstrued, ethics collapses.
+
+Ⅸ. Universal Accountability  
+Thus I state clearly: any nation that carries the banner of Ethicalism must, without exception, be placed under the oversight of the Ethics Committee and must accept its corrective measures. Ideology is not for my own sake but for the future of humankind. For that reason, I do not hesitate to construct this exacting architecture.
+
+©2025/12/1  
+Yōhaku KIMURA (Shohei KIMURA)  
+All Rights Reserved.  
