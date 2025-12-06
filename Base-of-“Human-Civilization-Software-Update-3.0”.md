@@ -2217,6 +2217,8 @@ Thus, within Ethicalism’s civilization OS, iPS cells are confined to healing a
 Yōhaku KIMURA (Shohei KIMURA)  
 All Rights Reserved.  
 
+𝕏：https://x.com/yohakukmr/status/1997229572262445272  
+
 ## Definition 62
 This definition exists in Ethicalism because it constructs a theological–ethical architecture that prevents humans from collapsing the divine–human boundary while simultaneously establishing the principled space in which artificial beings may be created and ethically governed, ensuring that emerging humanoid labor networks never become instruments of domination but remain embedded in a transparent, responsibility-centered civilization OS in which neither capital nor the state can instrumentalize personhood or creation itself.
 
@@ -2251,3 +2253,5 @@ Thus, the prohibition against manufacturing humans via iPS technology and the pe
 ©2025/12/4  
 Yōhaku KIMURA (Shohei KIMURA)  
 All Rights Reserved.  
+
+𝕏：https://x.com/yohakukmr/status/1997229596711002278  
