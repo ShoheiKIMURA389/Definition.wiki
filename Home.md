@@ -47,6 +47,7 @@ My work is an effort to speak responsibly about the world we share.
 - **Japanese name:** 木村翔平 / *Shōhei KIMURA*  
   ([Facebook – Meta Verified](https://www.facebook.com/profile.php?id=61572398409812))
 - **Pen name:** 木村杳白 / *Yōhaku KIMURA*  
+  ([Records of thought on 𝕏](https://x.com/yohakukmr))
 
 ### Profiles & Content
 - Fiction (Kakuyomu):  
