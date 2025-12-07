@@ -2255,3 +2255,73 @@ Yōhaku KIMURA (Shohei KIMURA)
 All Rights Reserved.  
 
 𝕏：https://x.com/yohakukmr/status/1997229596711002278  
+
+## Definition 64
+This definition exists in Ethicalism because it establishes a structural safeguard that prevents any single political or economic system—including Ethicalism itself—from hardening into an unquestioned orthodoxy, by preserving socialist states as protected singularities that function as live comparative environments, thereby ensuring continuous civilizational updating, prohibiting monopolization of evaluative authority, maintaining multi-polar autonomy within the global order, and embedding transparent, non-violent mechanisms for the verification, correction, and ethical accountability of all forms of power.
+
+### Definition: Ethical Exception Zones for Socialist States under Ethicalism
+Ⅰ. Declaration of Thought  
+Ethicalism does not condemn any form of state system as a "one-time historical mischoice." Capitalism and socialism alike are provisional solutions devised by humanity as mixed compositions of violence and hope, and both function as input data for updating the civilizational operating system. Accordingly, Ethicalism does not discard socialist states as "failed experiments." On the contrary, even after Ethicalism has diffused throughout the entire world, it still regards socialist states as entities that ought to be preserved as "singularities of civilizational evolution"—and from this stance the concept of the "ethical exception zone" arises.
+
+Ⅱ. Socialist Resistance to the Reduction of Life to Commodity Form  
+Socialism emerged as a historical act of resistance against the process by which the self-expansion of capital reduces human beings to mere means. What Marx criticized was not the market as such, but the reduction of human life to the commodity form. From the standpoint of Ethicalism, socialism must be recorded as an attempt to remeasure the world with the human being, rather than capital, as its standard, and the core of this project shares its trajectory with Ethicalism. Thus Ethicalism treats socialist states not as hostile others, but as prior cases that confronted the same problem on a different level of abstraction.
+
+Ⅲ. Socialist States as Ethical Exception Zones  
+In this perspective Ethicalism redefines socialist states as "ethical exception zones." Exception does not mean exoneration. Rather, it designates a form of institutional configuration whose complex historical stratification cannot be adequately handled by ordinary evaluative criteria and that must therefore be deliberately retained for the learning of civilization as a whole. An ethical exception zone is not a space kept alive as a relic of the Cold War, but a living reference environment through which the civilizational operating system continually examines its own past.
+
+Ⅳ. Conditional Guarantee of Continuation  
+Ethicalism grants this exception zone a principled "guarantee of continuation." This, however, is not a blank cheque to the regime as such, but a stringent form of conditional immunity. So long as a socialist state substantively maintains the fundamental principles of Ethicalism—transparency, accountability, non-violent governance, protection of minorities, and the self-limitation of monopolized power—its continued existence is affirmed by the civilizational operating system. Conversely, the moment it loses this ethical core, the regime ceases to be a "singularity to be protected" and is reduced to "one state among others" subjected to the ordinary evaluative protocol.
+
+Ⅴ. Corrective Protocols and the Limits of Ethicalism  
+Then what forms of corrective intervention are permissible when a socialist state is judged to have deviated ethically? At this point Ethicalism remains at the level of a "coordinate system of evaluation" and does not monopolize the authority to determine concrete means. What Ethicalism stipulates are only the minimum requirements of a corrective protocol: (1) the immediate and comprehensive disclosure of information, (2) the establishment of facts through multilateral auditing, and (3) the securing of channels for the expression of citizens' will. Specific measures—sanctions, diplomatic pressure, economic reconfiguration, or military action—are entrusted to open deliberation and consensus-building within the international community. Ethics may indicate direction, but it must not centrally prescribe the very manner in which force is to be used.
+
+Ⅵ. Multi-polar Civilizational Architecture  
+Through this structure Ethicalism does not become a universal religion that drives all states toward a single optimal solution. Rather, it aims at a "multi-polar civilizational architecture" in which different institutional forms coexist while sharing an ethical lower bound. Socialist states are institutional-historical logs that have implemented the relation among human beings, resources, and power in a configuration different from that of capitalist states, and by their very existence they continue to offer "alternative solutions" that Ethicalism must be able to consult in future crises. An erased institutional form can never again be used as material for reflection.
+
+Ⅶ. Socialist States as Safety Valve and Mirror  
+This definition does not aim to stage a scenario in which Ethicalism "saves" socialist states. The orientation is, if anything, the reverse. Ethicalism is aware of the danger that it might one day ossify into a single, self-sufficient justice, and in order to avert this danger it intentionally leaves "institutions other than itself" within the civilizational operating system. In this sense socialist states function as a safety valve and a mirror for Ethicalism, an externalized test environment through which it can monitor whether ethics has fallen into self-righteousness.
+
+Ⅷ. BitBuyer 0.8.1.a and the Third Abstraction Layer  
+The "partial liberation from capital" brought about by bitBuyer 0.8.1.a lifts the ideals of socialism and the dynamics of capitalism into a third layer of abstraction. Once capital begins to self-circulate on top of the operating system of Ethicalism, the conventional regime distinctions—capitalist or socialist—become nothing more than differences at the implementation layer. To preserve socialist states even at that stage is to secure for humanity a precious comparative apparatus through which it can simultaneously observe three strata: pre-capital, post-capital, and post-ethics. Ethicalism is a civilizational operating system that preserves not only the future but also the past.
+
+Ⅸ. Socialist States as Protected Singularities  
+In conclusion Ethicalism treats socialist states not as "errors to be eliminated" but as "singularities to be protected." Yet this protection is a conditional shelter granted in exchange for the observance of ethical principles, and the moment deviation occurs the circuit of "transparency and international re-evaluation" must be opened at once. Which corrective measures are to be taken—military, sanctions, or any other form of intervention—is not pre-fixed within this definition; such choices are always entrusted to open international deliberation and to plural ethical judgments. Ethicalism is not a doctrine that hard-codes the modes of exercising power, but a meta-principle that asserts that any exercise of power must be exposed, debated, and verified. The guarantee of the continued existence of socialist states is thus not a promise to preserve their regimes forever, but an invitation for them to remain, until the very end, at the table on which ethical examination is carried out.
+
+©2025/12/6  
+Yōhaku KIMURA (Shohei KIMURA)  
+All Rights Reserved.  
+
+## Definition 65
+This definition exists in Ethicalism because it establishes a regime-neutral evaluative framework that prevents any political system—democratic, authoritarian, monarchical, or otherwise—from claiming automatic moral legitimacy, by shifting the axis of judgment from institutional form to the concrete treatment of human beings, thereby ensuring non-violent civilizational updating, blocking the monopolization of power, embedding transparency and accountability across diverse regimes, and providing a shared ethical threshold through which deviations can be publicly detected, debated, and corrected.
+
+### Definition: Regime-Neutrality Principle of Ethicalism
+Ⅰ. Declaration of Thought  
+I declare: Ethicalism does not treat any form of state system as its enemy. What Ethicalism seeks to measure is not the "form"—whether a polity is democratic or authoritarian, monarchical or republican—but the "behavior": how, in concrete terms, that system treats human beings, restrains violence, opens information, fulfills accountability, and seeks to make monopoly and arbitrariness impossible. In other words, the subject of Ethicalism is not the regime as such, but the way in which human beings are treated.
+
+Ⅱ. Ethical Evaluation Beyond the Dictatorship Label  
+Therefore, even in a state that is regarded as being under dictatorship, so long as its rulers meet ethical standards, do not systematically violate the life, freedom, and dignity of citizens, do not exercise arbitrary violence, do not turn power into an end in itself but use it in a limited way for the public good, and maintain a minimum of transparency and accountability, Ethicalism does not censure the mere outward form labeled "dictatorship." What is to be condemned is not the label, but the non-ethical behavior itself.
+
+Ⅲ. Ethicalism as a Higher Coordinate System  
+Under this principle Ethicalism is not an ideology that imposes a single "ideal form of governance" upon the entire world. It is, rather, the opposite: a higher-order coordinate system that respects as a given the institutional forms each state has chosen within its own specific history, religion, culture, and economic structure, and that evaluates to what extent, within those forms, violence is restrained and freedom, equality, autonomy, and transparency are realized. States do not subordinate themselves to Ethicalism; Ethicalism observes the behavior of states.
+
+Ⅳ. A World of Ethical Preferencing, Not Uniform Regimes  
+Accordingly, what Ethicalism seeks is a world in which all human beings can enjoy ethical preferencing, not a world in which political systems have been made uniform. Ethicalism presupposes pluralization rather than unification of institutions and regards as a condition of civilizational stability the fact that diverse forms of governance are operated ethically in ways appropriate to their respective contexts. Institutional difference is not the problem. The problem is how that institution protects human beings and how it harms them.
+
+Ⅴ. Democracy Is Not Automatically Exonerated  
+In this light Ethicalism is not a doctrine that automatically grants immunity to democracy. Even a government elected through formal procedures may, from the standpoint of Ethicalism, be non-ethical if it sustains structural discrimination, abuses its apparatus of violence, abandons the rights of minorities, closes off information, and evades accountability. Conversely, even a system formally classified as a dictatorship may be positively evaluated by Ethicalism if, in practice, it protects the lives of citizens, restrains violence, and maintains a certain degree of transparency and accountability. Here John Rawls's "justice as fairness" can be reread not as a single institutional form but as a shared evaluative axis that multiple regimes may inhabit.
+
+Ⅵ. Questions Directed to Every Regime  
+Ethicalism poses only one fundamental question to each system of rule: how does its structure of governance control the monopoly of violence, what counter-flows does it prepare against the concentration of power, to what extent does it render decision-making transparent, and how far does it open the channels through which citizens may lodge objections? As Max Weber analyzed bureaucracy as "rationalized domination," Ethicalism does not measure the degree of rationalization itself, but asks where rationalized power is directed. In other words, is it domination for the sake of efficiency, or procedures for the sake of human beings?
+
+Ⅶ. Embedding Ethical Circuits Within Existing Regimes  
+When bitBuyer 0.8.1.a and the civilizational operating system of Ethicalism are introduced into each state, this does not mean that a new regime is laid on top of existing structures. Rather, by providing a technological basis for the self-amplification of capital circulation, for the transparency of information, and for decentralized, autonomous decision-making, it increases the scope within which any form of system can non-violently update itself. Democratic states remain democratic; monarchies remain monarchical; what they acquire is an Ethicalist circuit of adjustment within. The aim is not to replace institutions, but to embed circuits of ethics inside them.
+
+Ⅷ. Ethicalism and the Visibility of Deviations  
+Ethicalism itself is not a framework for deciding whether military intervention or the imposition of sanctions is justified. Such matters belong to the realm of international law and international politics and should be determined through the deliberations of states and the international community. What Ethicalism does provide is a common language that makes visible what counts as ethical deviation and at which thresholds the international community ought to consider corrective action. When Hannah Arendt analyzed totalitarianism, her aim was not simply the negation of a particular regime type, but the visualization of the "structure of deviation." In the same way Ethicalism is directed not at denying regimes, but at observing the structures of their deviations.
+
+Ⅸ. Protocol for Protecting Humans Within Any Regime  
+Taken together, Ethicalism is not a movement to unify forms of governance but a protocol for protecting human beings within any form of governance. Thus, even in a state regarded as being under dictatorship, Ethicalism does not censure it merely because of the regime label so long as the dictator acts ethically. What must be denied is not the word "dictatorship" as such, but behavior that departs from the domain of ethics. Ethicalism does not demolish institutions; it leaves within them room for ethical self-correction and only when that space is sealed off does it light the "warning signal" as a civilizational operating system. To place at the grammatical center not the shape of rule but the way human beings are treated—this is the core of the principle of regime-neutrality.
+
+©2025/12/6  
+Yōhaku KIMURA (Shohei KIMURA)  
+All Rights Reserved.  
