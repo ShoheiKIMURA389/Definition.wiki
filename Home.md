@@ -45,21 +45,21 @@ My work is an effort to speak responsibly about the world we share.
 # Identity
 
 - **Japanese name:** 木村翔平 / *Shōhei KIMURA*  
-  ([Facebook – Meta Verified](https://www.facebook.com/profile.php?id=61572398409812))
+  ([Facebook – Meta Verified](https://bitbuyer.dev/Facebook))
 - **Pen name:** 木村杳白 / *Yōhaku KIMURA*  
-  ([Records of thought on 𝕏](https://x.com/yohakukmr))
+  ([Records of thought on 𝕏](https://bitbuyer.dev/X))
 
 ### Profiles & Content
+- Gravatar:  
+  [shhkmr389 – Gravatar](https://bitbuyer.dev/bio)
+- Introduction Hub:  
+  [Evernote Introduction Hub](https://bitbuyer.dev/Self-Introduction)
 - Fiction (Kakuyomu):  
   [木村杳白 – Kakuyomu](https://kakuyomu.jp/users/s1301c5a/works)
 - Evernote Library (“図書室”):  
   [Personal Library](https://share.evernote.com/note/ceeec7a7-3876-eaf5-0ff1-d1a00d71ccc5)
 - Personal Hub:  
   [bitBuyer.dev/MyAddress](https://bitbuyer.dev/MyAddress)
-- Gravatar:  
-  [shhkmr389 – Gravatar](https://gravatar.com/shhkmr389)
-- Introduction Hub:  
-  [Evernote Introduction Hub](https://share.evernote.com/note/13987e43-d704-0046-8e37-595bdb942672)
 
 # Biography and Background
 
