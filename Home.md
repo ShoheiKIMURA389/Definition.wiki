@@ -33,7 +33,7 @@ I invented the theoretical architecture for the open-source autonomous trading A
 - **Visual Studio Code**  
   (heavy user; thank you, Microsoft, for a surprisingly elegant editor)  
 
-And—on a slightly personal note—my **Meta Verified Badge** was [approved in roughly two minutes](https://bitbuyer.dev/2025/05/01/how-i-got-that-elusive-meta-verification-badge-on-facebook-and-why-it-actually-mattered/) while my Facebook account was still almost entirely blank. I interpreted this as evidence that the **bitBuyer Project** had already been reviewed in advance. A quiet and unexpected vote of confidence. Thank you.
+And—on a slightly personal note—my **Meta Verified Badge** was [approved in roughly two minutes](https://bitBuyer.dev/2025/05/01/how-i-got-that-elusive-meta-verification-badge-on-facebook-and-why-it-actually-mattered/) while my Facebook account was still almost entirely blank. I interpreted this as evidence that the **bitBuyer Project** had already been reviewed in advance. A quiet and unexpected vote of confidence. Thank you.
 
 My professional goal is simple yet earnest:  
 **To contribute to the reduction of structural global risks by offering architecture-level solutions rather than rhetoric.**
@@ -45,21 +45,21 @@ My work is an effort to speak responsibly about the world we share.
 # Identity
 
 - **Japanese name:** 木村翔平 / *Shōhei KIMURA*  
-  ([Facebook – Meta Verified](https://bitbuyer.dev/Facebook))
+  ([Facebook – Meta Verified](https://bitBuyer.dev/Facebook))
 - **Pen name:** 木村杳白 / *Yōhaku KIMURA*  
-  ([Records of thought on 𝕏](https://bitbuyer.dev/X))
+  ([Records of thought on 𝕏](https://bitBuyer.dev/X))
 
 ### Profiles & Content
 - Gravatar:  
-  [shhkmr389 – Gravatar](https://bitbuyer.dev/bio)
+  [shhkmr389 – Gravatar](https://bitBuyer.dev/bio)
 - Introduction Hub:  
-  [Evernote Introduction Hub](https://bitbuyer.dev/Self-Introduction)
+  [Evernote Introduction Hub](https://bitBuyer.dev/Self-Introduction)
 - Fiction (Kakuyomu):  
   [木村杳白 – Kakuyomu](https://kakuyomu.jp/users/s1301c5a/works)
 - Evernote Library (“図書室”):  
   [Personal Library](https://share.evernote.com/note/ceeec7a7-3876-eaf5-0ff1-d1a00d71ccc5)
 - Personal Hub:  
-  [bitBuyer.dev/MyAddress](https://bitbuyer.dev/MyAddress)
+  [bitBuyer.dev/MyAddress](https://bitBuyer.dev/MyAddress)
 
 # Biography and Background
 
@@ -91,7 +91,7 @@ The **bitBuyer Project** aims to create:
 **the world’s first self-funding open-source software**, capable of sustaining its own ongoing development through the profits of autonomous cryptocurrency trading.
 
 Official site:  
-**[bitBuyer Project](https://bitbuyer.dev)**
+**[bitBuyer Project](https://bitBuyer.dev)**
 
 ### Architecture
 
@@ -154,9 +154,9 @@ These works explore epistemology, ethics, and metaphysics in narrative form.
 
 Selected writings include:
 
-- *[The Cyberization Has Already Begun](https://bitbuyer.dev/2025/03/26/the-cyberization-has-already-begun-a-new-form-of-intelligence-blending-generative-ai-and-humans/)*  
-- *[Post-Human Design Log](https://bitbuyer.dev/2025/07/24/post-human-design-log-me-chatgpt-and-the-blueprint-for-the-next-intelligence/)*  
-- *[How Facebook’s Algorithm Recognized Me as an OSS Developer](https://bitbuyer.dev/2025/05/18/how-facebooks-algorithm-responded-to-meta-verification-the-moment-it-recognized-me-as-an-open-source-developer/)*
+- *[The Cyberization Has Already Begun](https://bitBuyer.dev/2025/03/26/the-cyberization-has-already-begun-a-new-form-of-intelligence-blending-generative-ai-and-humans/)*  
+- *[Post-Human Design Log](https://bitBuyer.dev/2025/07/24/post-human-design-log-me-chatgpt-and-the-blueprint-for-the-next-intelligence/)*  
+- *[How Facebook’s Algorithm Recognized Me as an OSS Developer](https://bitBuyer.dev/2025/05/18/how-facebooks-algorithm-responded-to-meta-verification-the-moment-it-recognized-me-as-an-open-source-developer/)*
 
 # SNS Operational Methodology
 
@@ -231,4 +231,4 @@ Because of this, I believe that transparency regarding personal motivation is no
 
 With affection, I share the following piece, which describes the quiet impetus behind my research and development trajectory:
 
-**[Lo que no le conté a nadie… hasta hoy.](https://bitbuyer.dev/2025/03/22/lo-que-no-le-conte-a-nadie-hasta-hoy/)**
+**[Lo que no le conté a nadie… hasta hoy.](https://bitBuyer.dev/2025/03/22/lo-que-no-le-conte-a-nadie-hasta-hoy/)**
