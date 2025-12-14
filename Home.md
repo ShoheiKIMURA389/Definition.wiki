@@ -45,21 +45,21 @@ My work is an effort to speak responsibly about the world we share.
 # Identity
 
 - **Japanese name:** 木村翔平 / *Shōhei KIMURA*  
-  ([Facebook – Meta Verified](https://bitBuyer.dev/Facebook))
+  ([Facebook – Meta Verified](https://bitBuyer.dev/Facebook?src=gthb))
 - **Pen name:** 木村杳白 / *Yōhaku KIMURA*  
-  ([Records of thought on 𝕏](https://bitBuyer.dev/X))
+  ([Records of thought on 𝕏](https://bitBuyer.dev/X?src=gthb))
 
 ### Profiles & Content
 - Gravatar:  
-  [shhkmr389 – Gravatar](https://bitBuyer.dev/bio)
+  [shhkmr389 – Gravatar](https://bitBuyer.dev/bio?src=gthb)
 - Introduction Hub:  
-  [Evernote Introduction Hub](https://bitBuyer.dev/Self-Introduction)
+  [Evernote Introduction Hub](https://bitBuyer.dev/Self-Introduction?src=gthb)
 - Fiction (Kakuyomu):  
-  [木村杳白 – Kakuyomu](https://kakuyomu.jp/users/s1301c5a/works)
+  [木村杳白 – Kakuyomu](https://bitBuyer.dev/kakuyomu/?src=gthb)
 - Evernote Library (“図書室”):  
   [Personal Library](https://share.evernote.com/note/ceeec7a7-3876-eaf5-0ff1-d1a00d71ccc5)
 - Personal Hub:  
-  [bitBuyer.dev/MyAddress](https://bitBuyer.dev/MyAddress)
+  [bitBuyer.dev/MyAddress](https://bitBuyer.dev/MyAddress?src=gthb)
 
 # Biography and Background
 
@@ -91,7 +91,7 @@ The **bitBuyer Project** aims to create:
 **the world’s first self-funding open-source software**, capable of sustaining its own ongoing development through the profits of autonomous cryptocurrency trading.
 
 Official site:  
-**[bitBuyer Project](https://bitBuyer.dev)**
+**[bitBuyer Project](https://bitBuyer.dev?src=gthb)**
 
 ### Architecture
 
