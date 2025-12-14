@@ -52,13 +52,13 @@ My work is an effort to speak responsibly about the world we share.
 ### Profiles & Content
 - Gravatar:  
   [shhkmr389 – Gravatar](https://bitBuyer.dev/bio?src=gthb)
-- Introduction Hub:  
-  [Evernote Introduction Hub](https://bitBuyer.dev/Self-Introduction?src=gthb)
-- Fiction (Kakuyomu):  
+- Introduction details:  
+  [Evernote Introduction](https://bitBuyer.dev/Self-Introduction?src=gthb)
+- Fictionalized Project (Kakuyomu – KADOKAWA):  
   [木村杳白 – Kakuyomu](https://bitBuyer.dev/kakuyomu/?src=gthb)
 - Evernote Library (“図書室”):  
   [Personal Library](https://share.evernote.com/note/ceeec7a7-3876-eaf5-0ff1-d1a00d71ccc5)
-- Personal Hub:  
+- Address:  
   [bitBuyer.dev/MyAddress](https://bitBuyer.dev/MyAddress?src=gthb)
 
 # Biography and Background
